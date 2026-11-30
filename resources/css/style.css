@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    width: 300px;
+    background-color: blue;
+    text-align: center;
+    padding: 30px 10px;
+    border-radius: 30px;
+    align-items: center;
+    border: solid rgb(7, 7, 95);
+    position: absolute;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    background-color: darkblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+label{
+    color: white;
+    padding: 10px 0px;
+    font-family: "Bodoni Moda";
+}
+input{
+    border-radius: 20px;
+    border: none;
+    padding: 5px;
+    background-color: rgb(31, 14, 109);
+}
+button{
+    background-color: rgb(16, 32, 122);
+    color: white;
+    border: none;
+    padding: 5px;
+    margin: 10px 0px 0px 0px ;
+    border-radius: 30px;
+    font-family: "Bodoni Moda";
+    width: 100px;
+}
