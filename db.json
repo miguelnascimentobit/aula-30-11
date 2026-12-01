@@ -13,46 +13,10 @@
       "senha": "maria38"
     },
     {
-      "id": "UNbWhCLmKA0",
-      "nome": "Miguel Junior Silva do Nascimento",
-      "email": "miguel.j.nascimento7@aluno.senai.br",
-      "senha": "12345"
-    },
-    {
-      "id": "MwO3UHTZyKc",
-      "nome": "",
-      "email": "",
-      "senha": ""
-    },
-    {
-      "id": "8cNuBkjtRvE",
-      "nome": "",
-      "email": "",
-      "senha": ""
-    },
-    {
-      "id": "fHHT7MA62CM",
-      "nome": "",
-      "email": "",
-      "senha": ""
-    },
-    {
-      "id": "KMG1VUPyOn4",
-      "nome": "",
-      "email": "",
-      "senha": ""
-    },
-    {
-      "id": "KcKSJg9ftuk",
-      "nome": "",
-      "email": "",
-      "senha": ""
-    },
-    {
-      "id": "5fiP7VhqzQ0",
-      "nome": "",
-      "email": "",
-      "senha": ""
+      "id": "fwXCDk52jyM",
+      "nome": "miguel",
+      "email": "miguel@email.com",
+      "senha": "12345678"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

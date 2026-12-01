@@ -5,27 +5,46 @@ async function create(data) {
 
             headers: {
                 "content-type": "application/json"
+
             },
             body: JSON.stringify(data)
-        }
-
-    )
+        });
     return RESPONSE
 
 }
+
 
 let form = document.querySelector("form")
 
 form.addEventListener("submit", async (e) => {
     e.preventDefault();
+
     let dados = new FormData(form)
+
+    let nome = dados.get("nome") || ""
+    let email = dados.get("email") || ""
+    let senha = dados.get("senha") || ""
+
+
+
+    if (nome.trim() === "" || email.trim() === "" || senha.trim() === "") {
+       alert("Não pode enviar em branco")
+        return;
+    }
+    else if (senha.length > 8) {
+       alert("Senha muito extensa!")
+        return;
+    }
+
+
     let sendData = {
         id: crypto.randomUUID(),
-        nome: dados.get("nome"),
-        email: dados.get("email"),
-        senha: dados.get("senha"),
+        nome: nome,
+        email: email,
+        senha: senha,
     }
+
     if (await create(sendData)) {
-        console.log("dados enviados com sucesso")
+        alert("Dados enviados com sucesso")
     }
 })

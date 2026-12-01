@@ -8,42 +8,47 @@
 form{
     display: flex;
     flex-direction: column;
-    height: 300px;
-    width: 300px;
-    background-color: blue;
+    height: 500px;
+    width: 500px;
+    background-color:#b6d0c7;
     text-align: center;
     padding: 30px 10px;
-    border-radius: 30px;
+    border-radius: 50px;
     align-items: center;
-    border: solid rgb(7, 7, 95);
-    position: absolute;
+    border: solid #727b77;
+    justify-content: center;
 }
 body{
     width: 100%;
     min-height: 100vh;
-    background-color: darkblue;
+    background-color:#5b6c6f;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 label{
-    color: white;
+    color: #000205;
     padding: 10px 0px;
     font-family: "Bodoni Moda";
+    font-size: 20px;
 }
 input{
     border-radius: 20px;
     border: none;
     padding: 5px;
-    background-color: rgb(31, 14, 109);
+    background-color: #ebefe1;
+    color:#000205;
+    height: 50px;
+    width: 300px;
 }
 button{
-    background-color: rgb(16, 32, 122);
+    background-color:#727b77;
     color: white;
     border: none;
     padding: 5px;
     margin: 10px 0px 0px 0px ;
     border-radius: 30px;
     font-family: "Bodoni Moda";
-    width: 100px;
+    width: 200px;
+    height: 40px;
 }
